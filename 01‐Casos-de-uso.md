@@ -1,5 +1,5 @@
 
-### CASOS DE USO:
+### Casos de uso:
 
 **ATORES:**                                                                      
 Usuário Master
