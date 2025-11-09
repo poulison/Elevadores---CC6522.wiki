@@ -1,14 +1,14 @@
 
 ### CASOS DE USO:
 
-**ATORES:**
+**ATORES:**                                                                      
 Usuário Master
 
 Usuário Controlador
 
 Hóspede
-
-**CASOS DE USO:**
+ 
+**CASOS DE USO:**                                                           
 UC01: Gerenciar Níveis de Acesso (Usuário Master)   
 
 UC02: Configurar Rede de Elevadores (Usuário Master)
